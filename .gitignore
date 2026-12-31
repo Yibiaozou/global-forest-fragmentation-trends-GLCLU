@@ -1,0 +1,20 @@
+# Unpacked inputs, output layers and scratch files
+/data/
+/output/
+/figures/figures/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+*.Rproj
+*.o
+*.so
+*.dll
+*.aux.xml
+*.zip
+*.tif
+*.tiff
+*.docx
+.DS_Store
+Thumbs.db
