@@ -45,11 +45,11 @@ own outputs, never the reference inputs.
 | Native forest classification, patch geometry and distances | [measure.R](R/measure.R) and [C++ kernels](src/) |
 | Pooled reference limits and index calculation | [fit_v5.R](R/fit_v5.R), [build_layers.R](R/build_layers.R) |
 | GeoTIFF export | [export_v5.R](R/export_v5.R) |
-| Figure 1: from forest cells to indices | [Figure_1.R](figures/Figure_1.R) |
-| Figure 2: global maps and regional time series | [Figure_2.R](figures/Figure_2.R) |
-| Figure 3: spatial scale and availability | [Figure_3.R](figures/Figure_3.R) |
-| Figure 4: agreement with the earlier 5 km dataset | [Figure_4.R](figures/Figure_4.R), [agreement.R](validation/agreement.R) |
-| Figure 5: direct measurements versus spatial averaging | [Figure_5.R](figures/Figure_5.R), [scale.R](analysis/scale.R) |
+| Figure 1: from forest cells to indices | [Figure_1.R](Figure_1.R) |
+| Figure 2: global maps and regional time series | [Figure_2.R](Figure_2.R) |
+| Figure 3: spatial scale and availability | [Figure_3.R](Figure_3.R) |
+| Figure 4: agreement with the earlier 5 km dataset | [Figure_4.R](Figure_4.R), [agreement.R](validation/agreement.R) |
+| Figure 5: direct measurements versus spatial averaging | [Figure_5.R](Figure_5.R), [scale.R](analysis/scale.R) |
 | Supplementary Table 1 | [qa_geometry.R](validation/qa_geometry.R), [area_pairs.R](validation/area_pairs.R) |
 | Support masks and complete time series | [support_dates.R](validation/support_dates.R), [check_availability.R](validation/check_availability.R) |
 | Independent reconstruction from the nine component maps | [qa_index.R](validation/qa_index.R) |
